@@ -1,0 +1,16 @@
+{
+  "name": "learn-ai",
+  "version": "1.0.0",
+  "description": "learning about ai",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "dev"
+  },
+  "dependencies": {
+    "@google/genai": "^1.45.0",
+    "readline-sync": "^1.4.10"
+  }
+}
