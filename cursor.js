@@ -7,7 +7,7 @@ import path from 'path';
 const exec = promisify(execCb);
 const BASE_DIR = '/home/runtime-chaos/github/cursor';
 const History = [];
-const genAi = new GoogleGenAI({ apiKey: "AIzaSyDt9ZGL-uM1SNd8-P7RM2R25PkSFw1AKxc" });
+const genAi = new GoogleGenAI({ apiKey: "" });
 const writeFileDeclaration = {
 
     name: "write_file",

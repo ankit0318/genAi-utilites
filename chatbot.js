@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 import readlineSync from "readline-sync";
 
-const genai = new GoogleGenAI({ apiKey: "AIzaSyDt9ZGL-uM1SNd8-P7RM2R25PkSFw1AKxc" });
+const genai = new GoogleGenAI({ apiKey: "" });
 const models = await genai.models.list();
 
 

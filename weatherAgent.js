@@ -1,7 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import readlineSync from "readline-sync";
 
-const genAi = new GoogleGenAI({ apiKey: "AIzaSyDt9ZGL-uM1SNd8-P7RM2R25PkSFw1AKxc" });  // Use env var for security
+const genAi = new GoogleGenAI({ apiKey: "" });  // Use env var for security
 
 const getSum = ({ num1, num2 }) => {
     return num1 + num2;
